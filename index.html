@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <main>
+      <div class="left">
+        <div class="logo">
+            <div class="logoContainer">
+                <img src="assets/lucide--mountain.svg" alt="" ;">
+            </div>
+    <span class="logoTxt">TP-DEV-CHT</span>
+        </div>
+        <div class="leftContainer">
+            <h1>
+          On se fait un formulaire sympa pour apprendre le JavaScript et le
+          Fetch
+        </h1>
+        <h3>
+          Nous allons apprendre à gérer la saisie utilisateur et à manipuler le
+          DOM en temps réel.
+        </h3>
+        </div>
+      </div>
+      <div class="right">
+        <div class="wrapperRight">
+            <div class="logInButtons">
+          <button id="google">
+            <img src="assets/Google__G__logo.svg.webp" alt="Logo G de Google" />
+            <p><span>Google</span> avec Google</p>
+          </button>
+          <button id="github">
+            <img src="assets/github logo.png" alt="Logo de GitHub" />
+            <p><span>GitHub</span> avec GitHub</p>
+          </button>
+        </div>
+        <div class="separatorWrapper">
+            <div class="separator"></div> <span>ou</span> <div class="separator"></div>
+        </div>
+        <form class="form" action="">
+            <label for="nameInput">Nom complet</label>
+            <div class="inputError nameError"></div>
+        <input
+          id="nameInput"
+          name="nameInput"
+          type="text"
+          placeholder="Ex: Jean Dupont"
+          required
+        />
+        <label for="email">Adresse e-mail</label>
+        <div class="inputError emailError"></div>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          placeholder="Ex: jean.dupont@email.com"
+          required
+        />
+        <label for="postalAddr">Adresse postale</label>
+        <div class="inputError postalError"></div>
+        <input
+          id="postalAddr"
+          name="postalAddr"
+          type="text"
+          placeholder="Ex: 42 Avenue des Champs-Élysées"
+          required
+        />
+        <div class="cityInfos">
+            <div class="zip">
+                <label for="zip">Code postal</label>
+                <div class="inputError zipError"></div>
+        <input type="number" name="zip" id="zip" placeholder="Ex: 75008" required/>
+            </div>
+            <div class="city">
+                <label for="city">Ville</label>
+                <div class="inputError cityError"></div>
+                <select name="city" id="city" disabled>
+                    <option value="" disabled selected hidden> Saisissez un code postal</option>
+                </select>
+            </div>
+        </div>
+        <button class="submitButton">Adhérez ici</button>
+        <div class="connectTxt">
+            <p>Vous avez déjà un compte ? <span class="connectAcc">Connectez-vous ici</span></p>
+        </div>
+      </div>
+        </form>
+    </div>
+    </main>
+    <script src="js/form.js"></script>
+  </body>
+</html>

@@ -1,0 +1,262 @@
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+* {
+  font-family: "Inter", sans-serif;
+}
+
+body {
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+}
+
+main {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.left {
+  flex: 0 0 50%;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(
+    circle at -20% 0%,
+    #080714 0%,
+    #2b276b 40%,
+    #322d7e 50%,
+    #3a3796 60%
+  );
+  color: whitesmoke;
+  gap: 300px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-left: 50px;
+  margin-top: 40px;
+}
+
+.logoContainer {
+  background-color: #58585870;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border: #80808050 2px solid;
+}
+
+.logoTxt {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.logoTxt:hover {
+  border-bottom: whitesmoke 2px solid;
+  cursor: pointer;
+}
+
+.logoContainer img {
+  width: 35px;
+}
+
+.leftContainer {
+  display: flex;
+  flex-direction: column;
+  padding: 60px;
+  max-width: 80%;
+  align-items: center;
+  margin-top: -200px;
+  flex-wrap: wrap;
+}
+
+.leftContainer h1 {
+  font-size: 60px;
+}
+
+.leftContainer h3 {
+  font-size: 30px;
+  font-weight: 300;
+}
+
+.right {
+  flex: 0 0 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+  flex-wrap: wrap;
+}
+
+.wrapperRight {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  width: 70%;
+}
+
+.logInButtons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.logInButtons img {
+  width: 30px;
+  height: 30px;
+}
+
+.logInButtons button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 270px;
+  background: none;
+  border: 1px #80808050 solid;
+  border-radius: 50px;
+  height: 60px;
+  font-size: 17px;
+  font-weight: 550;
+  color: #3b3b3b95;
+  span {
+    color: #3b3b3b;
+  }
+}
+
+.logInButtons button:hover {
+  cursor: pointer;
+  background-color: #e6e6e6;
+}
+
+.separatorWrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: #525252;
+}
+
+.separator {
+  width: 100%;
+  border-top: #80808050 solid 1px;
+}
+
+.form {
+  flex-wrap: wrap;
+  display: flex;
+  flex-direction: column;
+  min-width: 100%;
+  gap: 20px;
+  input {
+    border-radius: 5px;
+    height: 20px;
+    border: #80808050 solid 1px;
+    background-color: #96969610;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  input::placeholder {
+    color: #a1a1a1;
+  }
+
+  label {
+    margin-bottom: -15px;
+    font-weight: 600;
+    color: #3b3b3b;
+    font-size: 17px;
+  }
+}
+
+.cityInfos {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  width: 100%;
+}
+
+.cityInfos select {
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  padding: 14px;
+  border: #80808050 solid 1px;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: 500;
+  background-color: #96969610;
+}
+
+.zip {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.city {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.submitButton {
+  display: inline;
+  padding: 18px;
+  font-size: 18px;
+  background-color: #6c39be;
+  color: whitesmoke;
+  border-radius: 50px;
+  border: 1px purple solid;
+  font-weight: 550;
+}
+
+.submitButton:hover {
+  cursor: pointer;
+  background-color: #8e4df7;
+}
+
+.connectTxt {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: -10px;
+  font-weight: 550;
+  color: #3b3b3b95;
+  .connectAcc {
+    color: #3b3b3b;
+    border-bottom: 2px #c2c2c295 solid;
+  }
+  .connectAcc:hover {
+    cursor: pointer;
+    color: #8e4df7;
+    border-color: #8e4df795;
+  }
+}
+
+.inputError {
+  display: none;
+  background-color: red;
+  padding: 5px;
+  color: whitesmoke;
+  font-weight: 550;
+  margin-bottom: -10px;
+}
